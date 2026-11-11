@@ -1,0 +1,16 @@
+{
+  "name": "firstage",
+  "owner": {
+    "name": "Firstage",
+    "email": "contact@firstage.ai"
+  },
+  "description": "Make and edit private Firstage photobook drafts from the photos in your Firstage library.",
+  "plugins": [
+    {
+      "name": "firstage",
+      "source": "./plugins/firstage",
+      "description": "Make and edit private Firstage photobook drafts from the photos in your Firstage library.",
+      "version": "0.22.0"
+    }
+  ]
+}

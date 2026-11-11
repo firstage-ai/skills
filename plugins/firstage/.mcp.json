@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "firstage": {
+      "type": "http",
+      "url": "https://api.firstage.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "firstage",
+  "version": "0.22.0",
+  "description": "Make and edit private Firstage photobook drafts from the photos in your Firstage library.",
+  "author": {
+    "name": "Firstage",
+    "email": "contact@firstage.ai",
+    "url": "https://firstage.ai"
+  },
+  "homepage": "https://firstage.ai",
+  "repository": "https://github.com/firstage-ai/skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://firstage.ai/en/legals/privacy"
+}
