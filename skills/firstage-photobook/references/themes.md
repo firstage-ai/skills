@@ -2,7 +2,7 @@
 
 Pick by the occasion and the photos. Read what each theme looks like below, suggest one or two whose look fits what the person is making, such as a wedding album, a baby's first year, a family's years or a trip by the sea, and let the person choose by the name in their language. With no preference, start with the default. A saved book can change its theme later and keeps every page, photo and piece of writing.
 
-Generated from Firstage server 0.28.0. The tools' own list is current: when list_photo_sources differs from this file, follow the tool.
+Generated from Firstage server 0.30.0. The tools' own list is current: when list_photo_sources differs from this file, follow the tool.
 
 ## No theme (default)
 
@@ -223,3 +223,4 @@ A look is an arrangement proven on Firstage pages that the person can ask for by
 - [Magazine page](looks/magazine-page.md): A magazine article page: five photos on white paper under a bold slab-serif title, place names ruled in blue, Japanese body text and captions, and handwritten notes whose arrows point at the photos.
 - [Photo-filled letters](looks/photo-filled-letters.md): One big word filled with a photo that carries on whole below the letters, with a small spaced-out word above it and a few quiet lines over the photo.
 - [Hand-drawn doodles](looks/hand-drawn-doodles.md): A loose white pen line circles the person in a photo that fills the page, a square inset sits in a frame scribbled three times round, and hand lettering in white, cream and yellow runs among a hand-drawn music player, notes and stars.
+- [Vertical-text magazine spread](looks/vertical-text-magazine-spread.md): A magazine spread on warm white paper: two square photos side by side under a small header and a thin rule, an English paragraph and a vertical Japanese one beneath each, and a vertical title down the middle. The following page sets four photos over an article in three columns.

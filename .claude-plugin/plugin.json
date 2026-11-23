@@ -1,7 +1,7 @@
 {
   "name": "firstage",
-  "version": "0.28.0",
-  "description": "Make private Firstage photobook, calendar and card set drafts from the photos in your Firstage library.",
+  "version": "0.30.0",
+  "description": "Make private Firstage photobook drafts from the photos in your Firstage library.",
   "author": {
     "name": "Firstage",
     "email": "contact@firstage.ai",

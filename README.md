@@ -1,6 +1,6 @@
 # Firstage skills
 
-Make a private photobook, calendar or card set draft from the photos in your Firstage library by chatting with an AI assistant. The assistant agrees on the photos and a theme with you, saves the draft in your Firstage account and gives you a link to it; you review, edit and order in Firstage. The full guide is at https://docs.firstage.ai/en/ai/connect/.
+Make a private photobook draft from the photos in your Firstage library by chatting with an AI assistant. The assistant agrees on the photos and a theme with you, saves the draft in your Firstage account and gives you a link to it; you review, edit and order in Firstage. The full guide is at https://docs.firstage.ai/en/ai/connect/.
 
 This repository is generated from the Firstage source; changes made here by hand are overwritten.
 
@@ -9,7 +9,7 @@ Plans and menus below were checked on 2026-11-21. Verified means we read the pro
 ## Use it in Claude.ai
 
 1. Connect Firstage: Customize → Connectors → Add custom connector, enter `https://api.firstage.ai/mcp` and sign in with your Firstage account. Every plan can add custom connectors, and the Free plan allows one (verified). On Team and Enterprise, an admin adds it under Organization settings → Connectors.
-2. Add a skill: download `firstage-photobook.zip`, `firstage-calendar.zip`, `firstage-cards.zip` from the [latest release](https://github.com/firstage-ai/skills/releases/latest), then Customize → Skills → Upload a skill. Code execution must be on (verified).
+2. Add a skill: download `firstage-photobook.zip` from the [latest release](https://github.com/firstage-ai/skills/releases/latest), then Customize → Skills → Upload a skill. Code execution must be on (verified).
 3. Ask in your own words, for example: "Make a photobook draft from my photos of last summer's trip to Lisbon."
 
 ## Use it in ChatGPT
@@ -28,8 +28,6 @@ Plans and menus below were checked on 2026-11-21. Verified means we read the pro
 ## Themes and looks
 
 - [Photobook themes](./skills/firstage-photobook/references/themes.md)
-- [Calendar themes](./skills/firstage-calendar/references/themes.md)
-- [Card families](./skills/firstage-cards/references/themes.md)
 
 Looks, proven arrangements you can ask for by describing them, are listed at the end of the photobook themes.
 
