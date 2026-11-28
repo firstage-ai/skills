@@ -10,7 +10,7 @@
       "name": "firstage",
       "source": "./",
       "description": "Make private Firstage photobook drafts from the photos in your Firstage library.",
-      "version": "0.30.0"
+      "version": "0.32.0"
     }
   ]
 }
