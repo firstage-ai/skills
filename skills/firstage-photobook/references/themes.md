@@ -2,7 +2,7 @@
 
 Pick by the occasion and the photos. Find the occasion in the index below, then read what each theme on it looks like, suggest one or two whose look fits what the person is making, such as a wedding album, a baby's first year, a family's years or a trip by the sea, and let the person choose by the name in their language. With no preference, start with the default. A saved book can change its theme later and keeps every page, photo and piece of writing.
 
-Generated from Firstage server 0.34.0. The tools' own list is current: when list_photo_sources differs from this file, follow the tool.
+Generated from Firstage server 0.35.0. The tools' own list is current: when list_photo_sources differs from this file, follow the tool.
 
 ## By occasion
 
@@ -23,6 +23,7 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 
 ### Anniversary / 기념일 / 記念日
 - Floral Keepsake / 꽃으로 간직한 날들 / 花でつづる思い出 (id `floral-keepsake`)
+- A Year of Us / 우리의 일 년 / ふたりの一年 (id `a-year-of-us`)
 - Circled Day / 동그라미 친 날 / 丸をつけた日 (id `circled-day`)
 - Where the Waves Reach / 파도가 닿은 자리 / 波の届くところ (id `coastal-watercolor`)
 - Day Count / 우리가 센 날들 / ふたりで数えた日 (id `day-count`)
@@ -30,17 +31,23 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Letter Home / 두 분께 쓰는 편지 / ふたりへの手紙 (id `letter-home`)
 - Meridian / 경도를 따라 / 経線をたどって (id `meridian`)
 - One Line Year / 한 줄로 이은 한 해 / 一本の線でつなぐ一年 (id `one-line-year`)
+- Our First Christmas / 우리의 첫 크리스마스 / ふたりのはじめてのクリスマス (id `our-first-christmas`)
 - Pinned Carnation / 가슴에 단 꽃 / 胸のカーネーション (id `pinned-carnation`)
 - Veil / 베일 너머 / ヴェール越しに (id `veil`)
 - White Wedding / 우리의 흰 페이지 / ふたりの白いページ (id `white-wedding`)
 
 ### Couple / 커플 / カップル
+- A Year of Us / 우리의 일 년 / ふたりの一年 (id `a-year-of-us`)
 - Arrivals / 도착 / 到着 (id `arrivals`)
 - Circled Day / 동그라미 친 날 / 丸をつけた日 (id `circled-day`)
 - Where the Waves Reach / 파도가 닿은 자리 / 波の届くところ (id `coastal-watercolor`)
 - Day Count / 우리가 센 날들 / ふたりで数えた日 (id `day-count`)
 - Garden at Dusk / 해 질 녘 정원 / 夕暮れの庭 (id `garden-at-dusk`)
+- The Last Night of the Year / 올해의 마지막 밤 / 今年最後の夜 (id `last-night-of-the-year`)
 - Meridian / 경도를 따라 / 経線をたどって (id `meridian`)
+- Our First Christmas / 우리의 첫 크리스마스 / ふたりのはじめてのクリスマス (id `our-first-christmas`)
+- Postcards from Winter / 겨울에서 온 엽서 / 冬からの絵はがき (id `postcards-from-winter`)
+- Two Mugs / 두 잔 / ふたつのマグ (id `two-mugs`)
 - Veil / 베일 너머 / ヴェール越しに (id `veil`)
 - White Wedding / 우리의 흰 페이지 / ふたりの白いページ (id `white-wedding`)
 
@@ -75,8 +82,20 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Paw Pads / 발바닥 젤리 / 肉球 (id `walk-notes`)
 
 ### Christmas / 크리스마스 / クリスマス
+- A Year of Us / 우리의 일 년 / ふたりの一年 (id `a-year-of-us`)
+- Christmas Morning / 크리스마스 아침 / クリスマスの朝 (id `christmas-morning`)
+- Dear Santa / 산타 할아버지께 / サンタさんへ (id `dear-santa`)
+- The Last Night of the Year / 올해의 마지막 밤 / 今年最後の夜 (id `last-night-of-the-year`)
+- Made by Hand / 손으로 만든 크리스마스 / 手づくりのクリスマス (id `made-by-hand`)
+- Our First Christmas / 우리의 첫 크리스마스 / ふたりのはじめてのクリスマス (id `our-first-christmas`)
+- Postcards from Winter / 겨울에서 온 엽서 / 冬からの絵はがき (id `postcards-from-winter`)
+- Red & Green / 빨강과 초록 / 赤と緑 (id `red-and-green`)
+- Snow Day / 눈 오는 날 / 雪の日 (id `snow-day`)
+- The Long Table / 긴 식탁 / 長いテーブル (id `the-long-table`)
 - Tied with a Ribbon / 리본을 묶은 겨울 / リボンを結んだ冬 (id `tied-with-a-ribbon`)
 - Twenty-Four Nights / 스물네 밤 / 二十四の夜 (id `twenty-four-nights`)
+- Two Mugs / 두 잔 / ふたつのマグ (id `two-mugs`)
+- Winter Lights / 겨울 불빛 / 冬のあかり (id `winter-lights`)
 
 ### Mother's & Father's Day / 어버이날 / 母の日・父の日
 - Floral Keepsake / 꽃으로 간직한 날들 / 花でつづる思い出 (id `floral-keepsake`)
@@ -88,17 +107,24 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Year by Year / 해마다 / 年ごとに (id `year-by-year`)
 - Around the Sun / 한 바퀴 / ひとめぐり (id `around-the-sun`)
 - Arrivals / 도착 / 到着 (id `arrivals`)
+- Christmas Morning / 크리스마스 아침 / クリスマスの朝 (id `christmas-morning`)
+- Dear Santa / 산타 할아버지께 / サンタさんへ (id `dear-santa`)
 - Four Frames / 네 컷 / 4カット (id `four-frames`)
 - Home Issue / 가족 화보 / 家族特集号 (id `home-issue`)
 - Letter Home / 두 분께 쓰는 편지 / ふたりへの手紙 (id `letter-home`)
+- Made by Hand / 손으로 만든 크리스마스 / 手づくりのクリスマス (id `made-by-hand`)
 - Number Window / 숫자 창 / 数字の窓 (id `number-window`)
 - One Line Year / 한 줄로 이은 한 해 / 一本の線でつなぐ一年 (id `one-line-year`)
 - Pinned Carnation / 가슴에 단 꽃 / 胸のカーネーション (id `pinned-carnation`)
+- Red & Green / 빨강과 초록 / 赤と緑 (id `red-and-green`)
 - Saekdong / 색동 / セクトン (id `silk-thread`)
+- Snow Day / 눈 오는 날 / 雪の日 (id `snow-day`)
+- The Long Table / 긴 식탁 / 長いテーブル (id `the-long-table`)
 - Tied with a Ribbon / 리본을 묶은 겨울 / リボンを結んだ冬 (id `tied-with-a-ribbon`)
 - Twenty-Four Nights / 스물네 밤 / 二十四の夜 (id `twenty-four-nights`)
 - Laurel / 월계관 / ローレル (id `upright-line`)
 - Paw Pads / 발바닥 젤리 / 肉球 (id `walk-notes`)
+- Winter Lights / 겨울 불빛 / 冬のあかり (id `winter-lights`)
 - Yearbook / 졸업 앨범 / 卒業アルバム (id `yearbook`)
 
 ### Year in review / 한 해 돌아보기 / 一年のふりかえり
@@ -107,6 +133,7 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Bold Landscape / 선명한 풍경 / くっきり風景 (id `bold-landscape`)
 - Day Count / 우리가 센 날들 / ふたりで数えた日 (id `day-count`)
 - Home Issue / 가족 화보 / 家族特集号 (id `home-issue`)
+- The Last Night of the Year / 올해의 마지막 밤 / 今年最後の夜 (id `last-night-of-the-year`)
 - One Line Year / 한 줄로 이은 한 해 / 一本の線でつなぐ一年 (id `one-line-year`)
 - Tied with a Ribbon / 리본을 묶은 겨울 / リボンを結んだ冬 (id `tied-with-a-ribbon`)
 - Twenty-Four Nights / 스물네 밤 / 二十四の夜 (id `twenty-four-nights`)
@@ -149,6 +176,15 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Good for: Baby milestones, Growing up, Birthday
 - Details: paper: Every page on paper #FBF6EC. type: Headings in Gaegu (normal, tracking 0 em), body in Quicksand, writing in ink #3D3631.
 
+## A Year of Us
+- Theme value: `theme: { id: 'a-year-of-us', version: 1 }`
+- Names: ko 우리의 일 년 | en A Year of Us | ja ふたりの一年
+- Look (ko): 벚꽃 핀 봄부터 새해 첫 아침까지, 한 커플의 일 년: 계절마다 한 장(章)이고, 아주 크고 가벼운 계절 단어와 짧은 문단이 사진 옆에 놓이며, 책은 서로에게 쓴 연말 편지로 끝납니다
+- Look (en): A couple’s year from the first blossoms to the first morning of the next: one chapter a season, each opened by a huge, light season word and a short paragraph beside the photographs, and a year-end letter to each other to close
+- Look (ja): 桜の春から新しい年の最初の朝まで、ふたりの一年をひとつにした一冊。季節ごとにひとつの章、大きく軽やかな季節の言葉と短い文章が写真の隣に並び、おたがいへの年末の手紙で終わります
+- Good for: Christmas, Couple, Anniversary
+- Details: paper: Every page on paper #F8F5EF. colour-and-rule: The theme places its 4 theme elements in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Archivo (normal), body in Fraunces, writing in ink #2E5041.
+
 ## Around the Sun
 - Theme value: `theme: { id: 'around-the-sun', version: 1 }`
 - Names: ko 한 바퀴 | en Around the Sun | ja ひとめぐり
@@ -175,6 +211,15 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Look (ja): 海の紺色の紙の上で、7度傾いた一本の斜線が風景を切り分け、文字がその線に沿って流れる旅のアルバム
 - Good for: Trips, Year in review
 - Details: paper: Every page on paper #0A2650. colour-and-rule: The theme places its 1 theme element in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Oswald (normal), body in Noto Sans KR, writing in ink #F3EDE6.
+
+## Christmas Morning
+- Theme value: `theme: { id: 'christmas-morning', version: 1 }`
+- Names: ko 크리스마스 아침 | en Christmas Morning | ja クリスマスの朝
+- Look (ko): 12월 25일을 시간으로 엮은 책: 큼직한 붉은 시각이 장마다 열리고, 아침의 사진이 한 면 가득 이어지며, 필름 같은 작은 두 컷이 큰 사진 한 장과 마주 봅니다
+- Look (en): December 25 told hour by hour: a huge red time opens each chapter, morning photographs run full across the page, and two small film frames face one large print
+- Look (ja): 12月25日を時刻で綴る一冊。大きな赤い時刻が章ごとに開き、朝の写真が一面いっぱいに続き、フィルムのような小さな二コマが大きな一枚と向かい合います
+- Good for: Christmas, Family life
+- Details: paper: Every page on paper #FBFAF7. colour-and-rule: The theme places its 3 theme elements in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Archivo (bold), body in Archivo, writing in ink #1E1B18.
 
 ## Circled Day
 - Theme value: `theme: { id: 'circled-day', version: 1 }`
@@ -203,6 +248,15 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Good for: Couple, Anniversary, Year in review
 - Details: paper: Every page on paper #F2EAF8. colour-and-rule: The theme places its 1 theme element in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Black Han Sans (normal), body in Noto Sans KR, writing in ink #1E1A18.
 
+## Dear Santa
+- Theme value: `theme: { id: 'dear-santa', version: 1 }`
+- Names: ko 산타 할아버지께 | en Dear Santa | ja サンタさんへ
+- Look (ko): 12월 한 달을 편지로 엮은 책: 장마다 편지 한 통이 열리고, 편지가 말하는 장면이 사진으로 이어지며, 흰 매트를 두른 스냅 사진이 한 면에 나란히 놓입니다
+- Look (en): A December told through letters: each chapter opens on one letter, the photographs show what it talks about, and white-matted snapshots sit side by side on the page
+- Look (ja): 12月をひと月ぶんの手紙で綴る一冊。章ごとに一通の手紙が開き、その手紙が語る場面が写真で続き、白いふちのスナップ写真がページに並びます
+- Good for: Christmas, Family life
+- Details: paper: Every page on paper #F3EDE1. colour-and-rule: The theme places its 1 theme element in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Fraunces (bold), body in Fraunces, writing in ink #2B2A33.
+
 ## Four Frames
 - Theme value: `theme: { id: 'four-frames', version: 1 }`
 - Names: ko 네 컷 | en Four Frames | ja 4カット
@@ -230,6 +284,15 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Good for: Pets, Family life, Year in review
 - Details: paper: Every page on paper #2E4C9A. colour-and-rule: The theme places its 1 theme element in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Playfair Display (bold), body in Gowun Dodum, writing in ink #FFFFFF.
 
+## The Last Night of the Year
+- Theme value: `theme: { id: 'last-night-of-the-year', version: 1 }`
+- Names: ko 올해의 마지막 밤 | en The Last Night of the Year | ja 今年最後の夜
+- Look (ko): 검정 종이 위 샴페인색 큰 숫자로 12월 31일 저녁부터 새해 첫 해까지를 세어 가는 연말 책
+- Look (en): A year-end book on black paper that counts December 31 from dinner to the first sunrise in giant champagne numerals
+- Look (ja): 黒い紙にシャンパン色の大きな数字で、12月31日の夕方から初日の出までを数えていく年越しの本
+- Good for: Christmas, Couple, Year in review
+- Details: paper: Every page on paper #121212. type: Headings in Archivo (bold), body in Archivo, writing in ink #E8D7B0.
+
 ## Letter Home
 - Theme value: `theme: { id: 'letter-home', version: 1 }`
 - Names: ko 두 분께 쓰는 편지 | en Letter Home | ja ふたりへの手紙
@@ -238,6 +301,15 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Look (ja): カーネーション色の罫線が入ったうす桃色の便箋にご両親の写真をのせて、ひと言ずつ手書きで添えて贈る一冊
 - Good for: Mother's & Father's Day, Family life, Anniversary
 - Details: paper: Every page on paper #FFE4E9. colour-and-rule: The theme places its 2 theme elements in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Nanum Pen Script (normal), body in Gowun Dodum, writing in ink #3B2E29.
+
+## Made by Hand
+- Theme value: `theme: { id: 'made-by-hand', version: 1 }`
+- Names: ko 손으로 만든 크리스마스 | en Made by Hand | ja 手づくりのクリスマス
+- Look (ko): 쿠키와 진저브레드 하우스, 포장지와 종이 눈송이: 가족이 직접 만든 것들을 크래프트지 위에 테이프로 붙인 책입니다. 크림색 메모지에는 무엇으로 만들었는지와 만들던 날의 이야기가 적히고, 사진은 폴라로이드로 놓이거나 한 면을 가득 채웁니다
+- Look (en): Cookies and a gingerbread house, wrapping paper and paper snowflakes: a book of the things a family made, taped onto kraft paper. Cream notes carry what each thing took and the story of the day it was made, and the photographs sit in white frames or fill a whole page
+- Look (ja): クッキーとジンジャーブレッドハウス、包み紙と紙の雪の結晶。家族が手でつくったものを、クラフト紙にテープでとめた一冊です。クリーム色のメモには使ったものと、つくった日の話が書かれ、写真は白い枠に収まるか、ページいっぱいに広がります
+- Good for: Christmas, Family life
+- Details: paper: Every page on paper #CDAF86. colour-and-rule: The theme places its 4 theme elements in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Playwrite IT Trad (normal), body in Kaisei Opti, writing in ink #2F2519.
 
 ## Meridian
 - Theme value: `theme: { id: 'meridian', version: 1 }`
@@ -266,6 +338,15 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Good for: Year in review, Anniversary, Family life
 - Details: paper: Every page on paper #F0EAD4. colour-and-rule: The theme places its 1 theme element in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Alfa Slab One (normal), body in Noto Sans KR, writing in ink #1D1D1B.
 
+## Our First Christmas
+- Theme value: `theme: { id: 'our-first-christmas', version: 1 }`
+- Names: ko 우리의 첫 크리스마스 | en Our First Christmas | ja ふたりのはじめてのクリスマス
+- Look (ko): 블러시 크림 종이 위에 크랜베리색 번호를 단 처음들을 두 사람이 번갈아 적는 첫 크리스마스 책
+- Look (en): A first-Christmas book on blush-cream paper where two people take turns writing the firsts, each numbered in cranberry
+- Look (ja): ブラッシュクリームの紙に、クランベリー色の番号を付けた「はじめて」を、ふたりが交互に書き綴る初めてのクリスマスの本
+- Good for: Christmas, Couple, Anniversary
+- Details: paper: Every page on paper #F5ECE6. colour-and-rule: The theme places its 3 theme elements in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Fraunces (bold), body in Fraunces, writing in ink #2C2328.
+
 ## Pinned Carnation
 - Theme value: `theme: { id: 'pinned-carnation', version: 1 }`
 - Names: ko 가슴에 단 꽃 | en Pinned Carnation | ja 胸のカーネーション
@@ -275,6 +356,24 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Good for: Mother's & Father's Day, Family life, Anniversary
 - Details: paper: Every page on paper #C9D3C7. colour-and-rule: The theme places its 1 theme element in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Cinzel (normal), body in Nanum Myeongjo, writing in ink #2A2422.
 
+## Postcards from Winter
+- Theme value: `theme: { id: 'postcards-from-winter', version: 1 }`
+- Names: ko 겨울에서 온 엽서 | en Postcards from Winter | ja 冬からの絵はがき
+- Look (ko): 연말 여행 한 철을 서로에게 쓴 엽서로 남긴 책: 엽서마다 장소를 큰 글자로 세우고 날짜를 타자로 찍으며, 엽서 번호는 우표 자리의 숫자가 됩니다. 마주 보는 앞면에는 흰 테두리를 두른 사진이 놓입니다
+- Look (en): A year-end trip kept as postcards two people wrote each other: each card names its place in large letters with the date typed above it, its number set where the stamp goes, facing the photograph in a white mat on the front
+- Look (ja): 年末の旅をふたりで書き合った絵はがきにした一冊。一枚ごとに場所を大きな文字で、日づけをタイプで刻み、はがきの番号は切手の場所の数字になります。向かいの表面には白いふちの写真が並びます
+- Good for: Christmas, Couple
+- Details: paper: Every page on paper #F2EEE6. type: Headings in Alfa Slab One (normal), body in Archivo, writing in ink #22314A.
+
+## Red & Green
+- Theme value: `theme: { id: 'red-and-green', version: 1 }`
+- Names: ko 빨강과 초록 | en Red & Green | ja 赤と緑
+- Look (ko): 크리스마스의 두 색을 단색 면으로 쓴 책: 장마다 초록이나 빨강 면에 큰 숫자와 큰 세리프 제목, 날짜 있는 짧은 이야기가 놓이고, 맞은편에는 사진이 한 면을 가득 채웁니다. 눈 오는 저녁 한 장은 붉은 듀오톤으로 두 면을 건너갑니다
+- Look (en): A book that keeps Christmas to its two colours: every chapter opens on a solid green or red page with a large numeral, a large serif title and a short dated story, beside one photograph that fills the whole page. One snowy evening runs across a spread in red duotone
+- Look (ja): クリスマスの二つの色をそのまま紙面にした一冊。章ごとに緑か赤の面へ大きな数字と大きな明朝体の題、日づけのある短いお話が置かれ、向かいの面は写真いっぱいに。雪の夜の一枚は、赤いデュオトーンで見開きをわたります
+- Good for: Christmas, Family life
+- Details: paper: Every page on paper #F4EEE2. colour-and-rule: The theme places its 3 theme elements in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in DM Serif Display (bold), body in EB Garamond, writing in ink #1E4B38.
+
 ## Saekdong
 - Theme value: `theme: { id: 'silk-thread', version: 1 }`
 - Names: ko 색동 | en Saekdong | ja セクトン
@@ -283,6 +382,24 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Look (ja): 百日の晴れ着の色とりどりの袖のように、五色の縞が本の外側を包み、一度だけ布となって写真を受け止める一冊
 - Good for: Baby milestones, Birthday, Family life
 - Details: paper: Every page on paper #F8F0EE. colour-and-rule: The theme places its 2 theme elements in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Cormorant Garamond (bold), body in Cormorant Garamond, writing in ink #2B2522.
+
+## Snow Day
+- Theme value: `theme: { id: 'snow-day', version: 1 }`
+- Names: ko 눈 오는 날 | en Snow Day | ja 雪の日
+- Look (ko): 첫눈부터 발자국까지, 눈 내린 겨울 한 철을 담은 책: 눈처럼 넓은 흰 여백에 작은 사진 한 장과 몇 줄의 날짜 있는 글이 놓이고, 눈사람과 썰매 언덕과 발자국이 한 면을 가득 채웁니다
+- Look (en): A winter of snow from the first flakes to the last footprints: one small photograph and a few dated lines sit in white margins as wide as fresh snow, and the snowman, the sledding hill and the footprints fill whole pages
+- Look (ja): 初雪から足あとまで、雪の降る冬をひとつにした一冊。雪のように広い白い余白に小さな写真と日づけのある数行が置かれ、雪だるまもソリの丘も足あとも、ページいっぱいに広がります
+- Good for: Christmas, Family life
+- Details: paper: Every page on paper #F6F7F9. colour-and-rule: The theme places its 2 theme elements in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Fraunces (normal), body in Fraunces, writing in ink #1D2838.
+
+## The Long Table
+- Theme value: `theme: { id: 'the-long-table', version: 1 }`
+- Names: ko 긴 식탁 | en The Long Table | ja 長いテーブル
+- Look (ko): 린넨빛 종이에 와인색 제목으로, 한 식탁에 앉은 세 세대의 크리스마스 저녁과 새해 아침 떡국을 자리 배치도까지 글자로 남기는 책
+- Look (en): A book for Christmas dinner and the New Year morning at one table, with three generations on linen paper, wine-red titles and a seating plan set in type
+- Look (ja): 麻色の紙にワイン色の題字で、ひとつの食卓を囲んだ三世代のクリスマスの夕食とお正月の朝のお雑煮を、席次表まで文字で残す一冊
+- Good for: Christmas, Family life
+- Details: paper: Every page on paper #EEE7DA. type: Headings in EB Garamond (normal), body in EB Garamond, writing in ink #2A2522.
 
 ## Tied with a Ribbon
 - Theme value: `theme: { id: 'tied-with-a-ribbon', version: 1 }`
@@ -301,6 +418,15 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Look (ja): 夜色の紙に真鍮色の数字で、クリスマスを待つ夜をひと晩ずつ開いていく本
 - Good for: Christmas, Family life, Year in review
 - Details: paper: Every page on paper #23242E. colour-and-rule: The theme places its 1 theme element in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Shippori Mincho (bold), body in Noto Serif KR, writing in ink #F2EADB.
+
+## Two Mugs
+- Theme value: `theme: { id: 'two-mugs', version: 1 }`
+- Names: ko 두 잔 | en Two Mugs | ja ふたつのマグ
+- Look (ko): 코코아 두 잔, 담요 한 장, 끝까지 못 본 영화, 성에 낀 창: 크리스마스 저녁을 아무 데도 가지 않고 집에서 보낸 두 사람의 책입니다. 손과 머그잔까지 가까이 다가간 사진이 한 면을 가득 채우고, 세로로 놓인 몇 줄의 글이 넓은 따뜻한 여백에 놓입니다
+- Look (en): A quiet Christmas at home for two: cocoa, one blanket, a movie never finished, a frosted window. Close photographs of hands and mugs fill whole pages, and a few lines set vertically stand in wide, warm margins
+- Look (ja): どこへも出かけず、家で過ごしたふたりのクリスマスの一冊。ココアが二杯、毛布が一枚、最後まで見られなかった映画、くもった窓。手とマグまで近づいた写真がページいっぱいに広がり、縦に組んだ数行が広くあたたかな余白に置かれます
+- Good for: Christmas, Couple
+- Details: paper: Every page on paper #FAF6EF. type: Headings in Fraunces (normal), body in Fraunces, writing in ink #5B3D2B.
 
 ## Laurel
 - Theme value: `theme: { id: 'upright-line', version: 1 }`
@@ -337,6 +463,15 @@ Each theme is listed once for every occasion it declares. The full theme value, 
 - Look (ja): いっぱいに広げた写真の上に手で裂いた紙を一枚のせて、その日の時刻と言葉を書き留める結婚アルバム
 - Good for: Wedding, Anniversary, Couple
 - Details: paper: Every page on paper #FCE9C5. colour-and-rule: The theme places its 1 theme element in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Noto Serif KR (normal), body in Noto Serif KR, writing in ink #2F2B2A.
+
+## Winter Lights
+- Theme value: `theme: { id: 'winter-lights', version: 1 }`
+- Names: ko 겨울 불빛 | en Winter Lights | ja 冬のあかり
+- Look (ko): 해가 진 뒤의 크리스마스만 담은 책: 한밤처럼 어두운 종이 위에 마켓의 전구, 거실의 트리, 식탁의 촛불이 한 면씩 켜지고, 불이 켜진 시각과 장소가 짧은 글로 남습니다
+- Look (en): A Christmas kept only after dark: market bulbs, the tree in the living room and the candles on the table come on one page at a time on midnight paper, each with the hour and the place it lit
+- Look (ja): 日が暮れたあとのクリスマスだけを集めた一冊。夜のように暗い紙に、マーケットの電球、居間のツリー、食卓のろうそくが一ページずつともり、明かりがついた時刻と場所が短い文で残ります
+- Good for: Christmas, Family life
+- Details: paper: Every page on paper #141E2B. colour-and-rule: The theme places its 3 theme elements in the empty corners of recipe pages, one rule after another spread by spread (sizes under its id in the theme-elements section). type: Headings in Fraunces (normal), body in IBM Plex Sans JP, writing in ink #F4EBD9.
 
 ## Yearbook
 - Theme value: `theme: { id: 'yearbook', version: 1 }`
