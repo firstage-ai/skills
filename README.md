@@ -33,7 +33,7 @@ Looks, proven arrangements you can ask for by describing them, are listed at the
 
 ## What it never does
 
-The skills and the connector never upload photos, order, pay, publish or delete. Upload photos in Firstage first, and review, edit and order in the Firstage editor.
+The skills and the Firstage connector never upload photos, order, pay, publish or delete. Upload photos in Firstage first, or from folders on your computer with the [Firstage photo connector](./photo-connector/README.md) in the Claude desktop app, which uploads only the photos you agree to. Review, edit and order in the Firstage editor.
 
 ## For developers
 

@@ -1,0 +1,62 @@
+{
+  "manifest_version": "0.3",
+  "name": "firstage-photos",
+  "display_name": "Firstage Photos",
+  "icon": "icon.png",
+  "version": "0.1.0",
+  "description": "Upload photos from folders on your computer to your Firstage library",
+  "long_description": "Lets Claude read the photo folders you choose and upload the originals you agree to into your own Firstage library. It lists photos with their capture dates, checks which ones Firstage already holds, and uploads the rest unchanged. It never changes, moves or deletes a file on your computer, and new photos stay private to you. Sign-in happens on the Firstage page in your browser, and the sign-in is kept in your system keychain.",
+  "author": {
+    "name": "Firstage",
+    "email": "contact@firstage.ai",
+    "url": "https://firstage.ai"
+  },
+  "homepage": "https://firstage.ai",
+  "privacy_policies": ["https://firstage.ai/en/legals/privacy"],
+  "keywords": ["firstage", "photos", "photobook", "upload"],
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.mjs", "${user_config.photo_folders}"]
+    }
+  },
+  "tools": [
+    {
+      "name": "connect_firstage",
+      "description": "Sign in to Firstage in the browser"
+    },
+    {
+      "name": "list_photo_folders",
+      "description": "List the chosen photo folders with photo counts, sizes and capture dates"
+    },
+    {
+      "name": "list_folder_photos",
+      "description": "List the photos in one folder with capture time, size and format"
+    },
+    {
+      "name": "check_uploaded_photos",
+      "description": "Check which photos are already in your Firstage library"
+    },
+    {
+      "name": "upload_photos",
+      "description": "Upload photos you agreed to into your Firstage library"
+    }
+  ],
+  "compatibility": {
+    "platforms": ["darwin", "win32"],
+    "runtimes": {
+      "node": ">=20.0.0"
+    }
+  },
+  "user_config": {
+    "photo_folders": {
+      "type": "directory",
+      "title": "Photo folders",
+      "description": "Folders Claude may read photos from. Nothing in them is changed.",
+      "multiple": true,
+      "required": true
+    }
+  }
+}
